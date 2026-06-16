@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MediCare · Premium Clinic</title>
+    <!-- Font Awesome (free icons) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" />
+    <!-- Google Fonts (clean typography) -->
+    <link rel="shortcut icon" href="doctor.png" type="image/x-icon">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- LOADING SCREEN -->
+    <div id="loader">
+        <div class="loader-icon"><i class="fas fa-heartbeat"></i></div>
+        <span>MediCare</span>
+        <div class="loader-bar">
+            <div class="loader-progress"></div>
+        </div>
+    </div>
+
+    <!-- STICKY NAVIGATION -->
+    <nav>
+        <div class="logo"><i class="fas fa-hospital-user"></i> MediCare</div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#doctors">Doctors</a></li>
+            <li><a href="#appointment">Appointment</a></li>
+            <li><a href="#testimonials">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode"><i
+                        class="fas fa-moon"></i></button></li>
+        </ul>
+        <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="hero">
+        <div class="hero-text">
+            <span class="badge">✨ Trusted Care</span>
+            <h1>Your Health, <br /><span class="highlight">Our Priority</span></h1>
+            <p>Compassionate, expert healthcare for you and your family. Modern facilities, personal attention.</p>
+            <div class="hero-buttons">
+                <a href="#appointment" class="btn btn-primary"><i class="fas fa-calendar-check"></i> Book
+                    Appointment</a>
+                <a href="#contact" class="btn btn-outline"><i class="fas fa-phone-alt"></i> Call Now</a>
+            </div>
+            <div class="hero-stats">
+                <span><i class="fas fa-user-md"></i> 15+ Experts</span>
+                <span><i class="fas fa-smile"></i> 5k+ Patients</span>
+                <span><i class="fas fa-clock"></i> 24/7 Support</span>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="hero-img-placeholder">
+                <i class="fas fa-user-md"></i>
+                <p>Professional Care</p>
+            </div>
+            <div class="floating-badge top-right"><i class="fas fa-star"></i> 4.9 Rating</div>
+            <div class="floating-badge bottom-left"><i class="fas fa-video"></i> Online Consult</div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about">
+        <div class="section-header">
+            <span class="section-tag">About Us</span>
+            <h2 class="section-title">Caring for Your Health, Always</h2>
+        </div>
+        <div class="about-grid">
+            <div class="about-card card glass">
+                <div class="about-icon"><i class="fas fa-heart"></i></div>
+                <h3>Our Mission</h3>
+                <p>To deliver compassionate, accessible healthcare with integrity and excellence.</p>
+            </div>
+            <div class="about-card card glass">
+                <div class="about-icon"><i class="fas fa-eye"></i></div>
+                <h3>Our Vision</h3>
+                <p>To be the most trusted health partner in every community we serve.</p>
+            </div>
+            <div class="about-card card glass">
+                <div class="about-icon"><i class="fas fa-check-circle"></i></div>
+                <h3>Why Choose Us</h3>
+                <p>Expert doctors, modern technology, and a patient-first approach.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services">
+        <div class="section-header">
+            <span class="section-tag">Our Services</span>
+            <h2 class="section-title">Comprehensive Healthcare</h2>
+        </div>
+        <div class="grid-3">
+            <div class="service-card card">
+                <div class="service-icon"><i class="fas fa-stethoscope"></i></div>
+                <h3>General Consultation</h3>
+                <p>Comprehensive checkups, diagnosis, and treatment plans.</p><a href="#"
+                    class="btn btn-small btn-outline">Learn More →</a>
+            </div>
+            <div class="service-card card">
+                <div class="service-icon"><i class="fas fa-baby"></i></div>
+                <h3>Child Care</h3>
+                <p>Pediatric care from birth through adolescence.</p><a href="#" class="btn btn-small btn-outline">Learn
+                    More →</a>
+            </div>
+            <div class="service-card card">
+                <div class="service-icon"><i class="fas fa-female"></i></div>
+                <h3>Women's Health</h3>
+                <p>Specialized care for all stages of life.</p><a href="#" class="btn btn-small btn-outline">Learn More
+                    →</a>
+            </div>
+            <div class="service-card card">
+                <div class="service-icon"><i class="fas fa-tooth"></i></div>
+                <h3>Dental Care</h3>
+                <p>Smile with confidence — expert dental services.</p><a href="#"
+                    class="btn btn-small btn-outline">Learn More →</a>
+            </div>
+            <div class="service-card card">
+                <div class="service-icon"><i class="fas fa-flask"></i></div>
+                <h3>Laboratory Testing</h3>
+                <p>Fast, accurate diagnostic tests and reports.</p><a href="#" class="btn btn-small btn-outline">Learn
+                    More →</a>
+            </div>
+            <div class="service-card card">
+                <div class="service-icon"><i class="fas fa-syringe"></i></div>
+                <h3>Vaccination</h3>
+                <p>Immunization for children, adults, and seniors.</p><a href="#"
+                    class="btn btn-small btn-outline">Learn More →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- DOCTORS -->
+    <section id="doctors">
+        <div class="section-header">
+            <span class="section-tag">Meet Our Team</span>
+            <h2 class="section-title">Expert Doctors</h2>
+        </div>
+        <div class="grid-3">
+            <div class="doctor-card card">
+                <div class="doc-img"><i class="fas fa-user-md"></i></div>
+                <h3>Dr. Rajesh Kumar</h3>
+                <p class="doc-specialty">General Physician</p>
+                <p class="doc-exp">15+ years · MBBS, MD</p>
+                <div class="social-icons"><i class="fab fa-facebook"></i><i class="fab fa-twitter"></i><i
+                        class="fab fa-linkedin"></i></div>
+            </div>
+            <div class="doctor-card card">
+                <div class="doc-img"><i class="fas fa-user-md"></i></div>
+                <h3>Dr. Priya Sharma</h3>
+                <p class="doc-specialty">Pediatrician</p>
+                <p class="doc-exp">12+ years · MBBS, DCH</p>
+                <div class="social-icons"><i class="fab fa-facebook"></i><i class="fab fa-twitter"></i><i
+                        class="fab fa-linkedin"></i></div>
+            </div>
+            <div class="doctor-card card">
+                <div class="doc-img"><i class="fas fa-user-md"></i></div>
+                <h3>Dr. Amit Singh</h3>
+                <p class="doc-specialty">Dentist</p>
+                <p class="doc-exp">10+ years · BDS, MDS</p>
+                <div class="social-icons"><i class="fab fa-facebook"></i><i class="fab fa-twitter"></i><i
+                        class="fab fa-linkedin"></i></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- APPOINTMENT -->
+    <section id="appointment">
+        <div class="section-header">
+            <span class="section-tag">Book Now</span>
+            <h2 class="section-title">Schedule Your Visit</h2>
+        </div>
+        <form id="appointmentForm" class="appointment-form glass">
+            <input type="text" id="fullName" placeholder="Full Name" required />
+            <input type="tel" id="mobile" placeholder="Mobile Number" required />
+            <input type="email" id="email" placeholder="Email Address" required />
+            <input type="number" id="age" placeholder="Age" min="1" />
+            <select id="gender">
+                <option value="">Gender</option>
+                <option>Male</option>
+                <option>Female</option>
+                <option>Other</option>
+            </select>
+            <select id="doctor">
+                <option value="">Select Doctor</option>
+                <option>Dr. Rajesh Kumar</option>
+                <option>Dr. Priya Sharma</option>
+                <option>Dr. Amit Singh</option>
+            </select>
+            <input type="date" id="appDate" required />
+            <input type="time" id="appTime" required />
+            <textarea id="message" rows="2" placeholder="Any special requests..."></textarea>
+            <button type="submit" class="btn btn-primary full-width"><i class="fas fa-check-circle"></i> Confirm
+                Appointment</button>
+        </form>
+    </section>
+
+    <!-- FACILITIES (quick) -->
+    <section id="facilities">
+        <div class="section-header">
+            <span class="section-tag">Facilities</span>
+            <h2 class="section-title">Clinic Amenities</h2>
+        </div>
+        <div class="grid-4 facilities-grid">
+            <div class="facility-item"><i class="fas fa-microscope"></i><span>Modern Equipment</span></div>
+            <div class="facility-item"><i class="fas fa-file-medical-alt"></i><span>Digital Reports</span></div>
+            <div class="facility-item"><i class="fas fa-couch"></i><span>Comfortable Waiting</span></div>
+            <div class="facility-item"><i class="fas fa-pills"></i><span>Pharmacy</span></div>
+            <div class="facility-item"><i class="fas fa-ambulance"></i><span>Emergency Support</span></div>
+            <div class="facility-item"><i class="fas fa-video"></i><span>Online Consultation</span></div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SLIDER -->
+    <section id="testimonials">
+        <div class="section-header">
+            <span class="section-tag">Testimonials</span>
+            <h2 class="section-title">What Our Patients Say</h2>
+        </div>
+        <div class="slider-container glass">
+            <div class="slider-track" id="sliderTrack">
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar"><i class="fas fa-user-circle"></i></div>
+                    <p>"Amazing care! The doctors truly listen and explain everything."</p>
+                    <div class="stars">★★★★★</div>
+                    <h4>— Sarah L.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar"><i class="fas fa-user-circle"></i></div>
+                    <p>"Professional, compassionate, and very efficient. Highly recommend."</p>
+                    <div class="stars">★★★★★</div>
+                    <h4>— John D.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar"><i class="fas fa-user-circle"></i></div>
+                    <p>"Quick diagnosis and effective treatment. Felt cared for."</p>
+                    <div class="stars">★★★★☆</div>
+                    <h4>— Emily R.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar"><i class="fas fa-user-circle"></i></div>
+                    <p>"Child care is top-notch. My kids love coming here."</p>
+                    <div class="stars">★★★★★</div>
+                    <h4>— Michael T.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar"><i class="fas fa-user-circle"></i></div>
+                    <p>"Dental service was painless and fast. Great experience."</p>
+                    <div class="stars">★★★★★</div>
+                    <h4>— Jessica W.</h4>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-avatar"><i class="fas fa-user-circle"></i></div>
+                    <p>"Online consultation saved me time. Very convenient."</p>
+                    <div class="stars">★★★★☆</div>
+                    <h4>— David P.</h4>
+                </div>
+            </div>
+            <div class="slider-dots" id="sliderDots"></div>
+        </div>
+    </section>
+
+    <!-- STATS COUNTER -->
+    <section id="stats">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <h2 id="stat1" data-count="5200">0</h2>
+                <p>Happy Patients</p>
+            </div>
+            <div class="stat-item">
+                <h2 id="stat2" data-count="15">0</h2>
+                <p>Expert Doctors</p>
+            </div>
+            <div class="stat-item">
+                <h2 id="stat3" data-count="12">0</h2>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat-item">
+                <h2 id="stat4" data-count="24">0</h2>
+                <p>24/7 Support</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section id="faq">
+        <div class="section-header">
+            <span class="section-tag">FAQ</span>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-container">
+            <div class="faq-item active">
+                <div class="faq-question">How to book an appointment? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">Use the appointment form above or call our helpline at +1 234 567 890.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">Do you accept online consultation? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">Yes, we offer telemedicine services via video call.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">What are clinic timings? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">Mon–Sat: 8:00 AM – 8:00 PM, Sunday: 9:00 AM – 2:00 PM.</div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question">How can I access my reports? <i class="fas fa-chevron-down"></i></div>
+                <div class="faq-answer">Reports are shared digitally via email or our patient portal.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT + MAP -->
+    <section id="contact">
+        <div class="section-header">
+            <span class="section-tag">Contact</span>
+            <h2 class="section-title">Get in Touch</h2>
+        </div>
+        <div class="contact-grid">
+            <div class="contact-info">
+                <p><i class="fas fa-map-pin"></i> 123 Health Ave, Wellness City</p>
+                <p><i class="fas fa-phone"></i> +1 234 567 890</p>
+                <p><i class="fas fa-envelope"></i> info@medicare.com</p>
+                <p><i class="fas fa-clock"></i> Mon–Sat 8am–8pm</p>
+                <div class="map-placeholder"><i class="fas fa-map-marked-alt"></i> Google Map — Clinic Location</div>
+            </div>
+            <form id="contactForm" class="contact-form glass">
+                <input type="text" id="cName" placeholder="Your Name" required />
+                <input type="email" id="cEmail" placeholder="Email Address" required />
+                <input type="text" id="cSubject" placeholder="Subject" />
+                <textarea id="cMessage" rows="4" placeholder="Your Message..."></textarea>
+                <button type="submit" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h3><i class="fas fa-hospital-user"></i> MediCare</h3>
+                <p>Your health, our mission.</p>
+            </div>
+            <div>
+                <h4>Quick Links</h4><a href="#hero">Home</a><a href="#about">About</a><a href="#services">Services</a><a
+                    href="#doctors">Doctors</a>
+            </div>
+            <div>
+                <h4>Services</h4><a href="#">Consultation</a><a href="#">Dental</a><a href="#">Lab Tests</a><a
+                    href="#">Vaccination</a>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <div class="social-icons"><i class="fab fa-facebook"></i><i class="fab fa-twitter"></i><i
+                        class="fab fa-instagram"></i><i class="fab fa-youtube"></i></div>
+            </div>
+        </div>
+        <div class="copyright">© 2026 MediCare Clinic. All rights reserved.</div>
+    </footer>
+
+    <!-- SCROLL TO TOP -->
+    <button id="scrollTop" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
